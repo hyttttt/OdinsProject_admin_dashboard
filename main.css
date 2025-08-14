@@ -1,0 +1,203 @@
+/*CSS Reset*/
+*,
+*::before,
+*::after {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.grid-container {
+	display: grid;
+	grid-template-areas: "sidebar header header header header" "sidebar content content content content";
+	grid-template-rows: 1fr 5fr;
+	grid-template-columns: 1fr 4fr;
+	height: 100vh;
+
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+	grid-area: header;
+	background-color: white;
+	box-shadow: 0px -3px 2px rgb(211, 210, 210) inset;
+	padding: 16px 32px;
+}
+
+.nav-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.search {
+	display: flex;
+	align-items: center;
+}
+
+#search-input {
+	background-color: rgb(231, 233, 238);
+	width: 40vw;
+	height: 1.5rem;
+	border-radius: 99px;
+	border: 0;
+	margin-left: 16px;
+	padding: 0 8px;
+}
+
+#search-input:focus {
+	outline: none;
+	border: 1px solid #2196f3;
+}
+
+.user-info {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.nav-bottom {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 16px;
+}
+
+.greeting {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.actions {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.actions button {
+	padding: 8px 32px;
+	border-radius: 99px;
+	font-weight: bold;
+	color: white;
+	background-color: #10ace6;
+	border: 0;
+	cursor: pointer;
+}
+
+.sidebar {
+	grid-area: sidebar;
+	background-color: #10ace6;
+	padding: 16px;
+	color: white;
+
+	display: grid;
+	grid-template-columns: 1fr 5fr;
+	align-content: start;
+    row-gap: 10px;
+}
+
+.sidebar img {
+    align-self: center;
+	filter: brightness(0) invert(1); /* Makes SVG icons appear white */
+}
+
+.content {
+	grid-area: content;
+	background-color: rgb(231, 233, 238);
+	padding: 32px 24px;
+
+	display: grid;
+	grid-template-areas: "project announcement" "project trending";
+	grid-template-columns: 3fr 1fr;
+	grid-row: 1fr 1fr;
+	gap: 24px;
+	overflow-y: auto;
+}
+
+.content h3 {
+	color: rgb(56, 56, 56);
+}
+
+.card {
+	background-color: white;
+	border-radius: 8px;
+	box-shadow: 4px 4px 4px rgb(211, 210, 210);
+	padding: 32px;
+}
+
+.project {
+	grid-area: project;
+
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.project-cards {
+	height: 100%;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr 1fr;
+	gap: 32px;
+}
+
+.project-cards .card {
+	box-shadow: 8px 0px rgb(240, 166, 29) inset, 4px 4px 4px rgb(211, 210, 210);
+}
+
+.project-action {
+	display: flex;
+	gap: 16px;
+	justify-content: end;
+	margin-top: 16px;
+}
+
+.project-action button {
+	border: 0;
+	cursor: pointer;
+	background-color: white;
+}
+
+.announcement {
+	grid-area: announcement;
+
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.announcement .card strong {
+	font-size: 0.8rem;
+}
+
+.announcement .card p {
+	font-size: 0.7rem;
+}
+
+.trending {
+	grid-area: trending;
+
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.trending .card {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.user {
+	display: flex;
+	gap: 8px;
+}
+
+.user strong {
+	font-size: 0.8rem;
+}
+
+.user p {
+	font-size: 0.7rem;
+}
